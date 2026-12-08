@@ -1,0 +1,30 @@
+{
+  "name": "Cue Remote",
+  "identifier": "com.alex.cueremote.source",
+  "apps": [
+    {
+      "name": "Cue Remote",
+      "bundleIdentifier": "com.alex.cueremote",
+      "developerName": "Alex",
+      "localizedDescription": "iPhone remote for QLab 5.",
+      "iconURL": "https://raw.githubusercontent.com/html-css-js23/cue-remote-releases/main/icon.png",
+      "versions": [
+        {
+          "version": "0.2.11",
+          "buildVersion": "11",
+          "date": "2026-12-08T17:29:40Z",
+          "downloadURL": "https://github.com/html-css-js23/cue-remote-releases/releases/download/v0.2.11/CueRemote.ipa",
+          "size": 279419,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Connects to QLab on your local network."
+        }
+      }
+    }
+  ],
+  "news": []
+}
