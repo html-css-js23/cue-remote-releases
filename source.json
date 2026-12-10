@@ -10,6 +10,14 @@
       "iconURL": "https://raw.githubusercontent.com/html-css-js23/cue-remote-releases/main/icon.png",
       "versions": [
         {
+          "version": "0.2.18",
+          "buildVersion": "18",
+          "date": "2026-12-10T06:27:23Z",
+          "downloadURL": "https://github.com/html-css-js23/cue-remote-releases/releases/download/v0.2.18/CueRemote.ipa",
+          "size": 334676,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.16",
           "buildVersion": "16",
           "date": "2026-12-10T05:33:47Z",
