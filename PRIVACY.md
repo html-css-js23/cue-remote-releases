@@ -14,6 +14,6 @@ Cue Remote is a remote control for QLab 5 on a Mac. It runs on your iPhone and t
 
 **Children:** the app collects no personal information from anyone.
 
-**Contact:** open an issue at https://github.com/html-css-js23/cue-remote-releases/issues
+**Contact:** appsupport.alexv@gmail.com
 
 Last updated: 10 December 2026
