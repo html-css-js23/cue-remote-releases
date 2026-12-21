@@ -10,6 +10,14 @@
       "iconURL": "https://raw.githubusercontent.com/html-css-js23/cue-remote-releases/main/icon.png",
       "versions": [
         {
+          "version": "0.2.23",
+          "buildVersion": "23",
+          "date": "2026-12-21T16:11:11Z",
+          "downloadURL": "https://github.com/html-css-js23/cue-remote-releases/releases/download/v0.2.23/CueRemote.ipa",
+          "size": 331698,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.22",
           "buildVersion": "22",
           "date": "2026-12-21T16:04:47Z",
@@ -79,14 +87,6 @@
           "date": "2026-12-09T17:38:31Z",
           "downloadURL": "https://github.com/html-css-js23/cue-remote-releases/releases/download/v0.2.13/CueRemote.ipa",
           "size": 294613,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.2.12",
-          "buildVersion": "12",
-          "date": "2026-12-08T19:12:58Z",
-          "downloadURL": "https://github.com/html-css-js23/cue-remote-releases/releases/download/v0.2.12/CueRemote.ipa",
-          "size": 279418,
           "minOSVersion": "16.0"
         }
       ],
